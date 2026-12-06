@@ -720,3 +720,44 @@ html[data-theme="dark"] #features .card:nth-child(3n) { background: #123B28; bor
 html[data-theme="dark"] .brief-item:nth-child(4) { background: #123B28; border-color: #26573F; }
 html[data-theme="dark"] .callout { border-left-color: #00E59A; }
 html[data-theme="dark"] .limit-grid p { border-left-color: #00E59A; }
+
+/* ROUND 6 2026-12-06 (live-browser audit round 5: 8/10). Second-order dead
+   space only. Visual/copy-presentation only: supporting lines verbatim from
+   each page's own copy; no new claims, prices, or facts; no links removed. */
+
+/* #1 — pricing explainer trio: "Call minutes" was ~150px tall against
+   347px / 290px neighbours. A second paragraph, verbatim from the pricing
+   page's own FAQ ("Do you charge per employee?", "What happens when we
+   reach our monthly limit?"). */
+.cost-card p + p { margin-top: 0.7em; }
+
+/* #2 — brief-grid rows: the left cards were ~56px shorter than the right
+   ones (85px in live Manrope). Each short card gains a second paragraph,
+   verbatim from the homepage's own copy (hero proof line + H1 for card 1;
+   invoices + payments feature cards for card 3). */
+.brief-item p + p { margin-top: 0.7em; }
+
+/* #3 — top-up box: the list occupied only the left ~50% of the box. The
+   four packs become a 4-tile grid with big prices — same numbers, same
+   labels, no new content. */
+.topup-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+@media (min-width: 760px) { .topup-grid { grid-template-columns: repeat(4, 1fr); } }
+.topup-tile { background: var(--surface); border: 1px solid var(--green-line); border-radius: var(--radius-sm); padding: 14px 16px; }
+.topup-tile p { margin: 0; }
+.topup-tile p + p { margin-top: 4px; }
+.topup-kind { font-size: 0.85rem; color: var(--muted); }
+.topup-amount { font-weight: 700; }
+.topup-price { font-family: "Manrope", "Inter", sans-serif; font-size: 1.5rem; font-weight: 800; color: var(--green); }
+
+/* #4 — footer: Product held 19 links, Compare 5, Company 8 — ~400-500px
+   of blank under the short columns. Five balanced columns: features split
+   Product / Run the business, Compare gains the 4 alternatives pages,
+   Company gains tour + integrations + missed-call tool. No links removed. */
+@media (min-width: 900px) { .footer-grid { grid-template-columns: repeat(5, 1fr); gap: 24px; } }
+
+/* #4b — who-links: in live Manrope "Small businesses" lands alone on a
+   second line; locally (fallback font) all ten links fit on one line, so
+   no local check can reproduce the wrap. text-wrap: balance spreads the
+   links evenly across the lines whatever the font — no lone link on a
+   mostly-empty line. */
+.who-links { text-wrap: balance; }
