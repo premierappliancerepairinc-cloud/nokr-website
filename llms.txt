@@ -41,6 +41,9 @@ Owners of US service businesses — field service first: appliance repair, HVAC,
 - [Workiz alternative](https://getnokr.com/alternatives/workiz/): Nokr as the alternative to Workiz — Dana runs the whole business by voice, with diagnostics from real manuals and inventory on every plan. Workiz publishes no prices.
 - [CRM for beauty salons](https://getnokr.com/for/beauty-salons/): Appointments per stylist, client cards, online booking, Tap to Pay and tips — the same CRM runs any service business, from a beauty salon to a studio.
 - [CRM for cleaning businesses](https://getnokr.com/crm-for-cleaning-business/): Customer cards, the regular schedule, crew briefs, invoices and Tap to Pay for cleaning companies — with Dana answering calls and booking.
+- [Product tour](https://getnokr.com/tour/): A guided look at the Nokr app — the menu, the schedule, Dana, parts, and team chat — with real screenshots.
+- [Works with](https://getnokr.com/integrations/): Nokr works with QuickBooks Online, Stripe, Gmail, and Outlook.
+- [Missed-call cost estimator](https://getnokr.com/tools/missed-call-cost/): Estimate what missed calls cost your business each month, from your own numbers.
 
 ## Pricing
 
