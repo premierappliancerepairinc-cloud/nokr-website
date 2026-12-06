@@ -761,3 +761,36 @@ html[data-theme="dark"] .limit-grid p { border-left-color: #00E59A; }
    links evenly across the lines whatever the font — no lone link on a
    mostly-empty line. */
 .who-links { text-wrap: balance; }
+/* ROUND 7 2026-12-06 (live-browser audit round 6: 7.5/10). ONE systemic fix:
+   equal-height stretching WITH internal distribution. Round 5 removed forced
+   equal heights (align-items: start) to kill internal blanks; that traded
+   stepped bottom edges for the blank. This round does both: cards stretch to
+   the row height, and their content distributes inside, so bottom edges align
+   and there is no large internal blank. Visual only; supporting lines verbatim
+   from each page's own copy (Platform page for the Platform card; pricing FAQ
+   for the cost trio; Parts page for tour Step 4). */
+
+/* #1 — restore stretch on the grids round 5 set to start. The limit-grid
+   keeps start (Dana "Her limits" — not flagged, untouched). */
+.grid.grid-2 { align-items: stretch; }
+.brief-grid, .cost-grid { align-items: stretch; }
+
+/* #2 — cards become flex columns; content distributes between their blocks,
+   so a shorter card's slack becomes airy spacing between its blocks, not a
+   void at the bottom. */
+.grid.grid-2 .card, .brief-item, .cost-card { display: flex; flex-direction: column; justify-content: space-between; }
+
+/* #3 — the feature-grid CTA card keeps its text grouped at the top and pins
+   its button to the card bottom instead of spreading. */
+#features .card-cta { justify-content: flex-start; }
+#features .card-cta p:last-child { margin-top: auto; }
+
+/* #4 — top-up tiles: the Telephony amount wraps to two lines and sets the row
+   height; the first three tiles had ~43px of empty space below their prices.
+   A two-line min-height on the amount (17px x 1.65 x 2 = 3.3em) aligns all
+   prices and trims that void while keeping the tiles equal height. */
+.topup-amount { min-height: 3.3em; }
+
+/* #5 — dark theme: top-up prices were muted dark green (#006941) on the dark
+   green tile surface. Bright emerald, matching the dark stat numerals. */
+html[data-theme="dark"] .topup-price { color: #00E59A; }
