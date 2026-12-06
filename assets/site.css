@@ -225,19 +225,19 @@ main { min-height: 40vh; }
 html[data-theme="dark"] {
   color-scheme: dark;
   --green-soft: #0A2119;
-  --green-line: #1B4A35;
+  --green-line: #26573F;
   --ink: #FFFFFF;
   --ink-soft: #D7E8DD;
   --muted: #8FA89B;
-  --line: #14352A;
+  --line: #1F4A37;
   --bg: #03120D;
-  --bg-soft: #071A14;
-  --surface: #0A2119;
+  --bg-soft: #0A2119;
+  --surface: #0F2F21;
   --link: #00E59A;
   --amber: #FBBF24;
   --amber-soft: #2E2113;
   --amber-text: #FBBF24;
-  --input-border: #1B4A35;
+  --input-border: #26573F;
   --shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
   --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.35);
 }
@@ -672,3 +672,51 @@ html[data-theme="dark"] .hero-foot-proof::before { color: #00E59A; }
    "Tap to Pay") and stat-band numerals were dark green on dark green. */
 html[data-theme="dark"] .brief-stat { color: #00E59A; }
 html[data-theme="dark"] .stat-band strong { color: #00E59A; }
+/* ROUND 5 2026-12-06 (live-browser audit round 4: 7/10, down from 8/10).
+   Systemic dead space from unbalanced columns + forced equal heights.
+   Visual/copy-presentation only: no new claims, prices, or facts;
+   supporting lines verbatim from each page's own copy (Dana FAQ for the
+   Dana duos; Platform/Parts/Team pages for the tour steps). */
+
+/* #1 — "Small businesses" must never split mid-phrase. The live browser
+   (Manrope) wrapped it at 1920px while the local render (fallback font)
+   did not; nowrap on the link makes the fix font-independent. */
+.who-links a { white-space: nowrap; }
+
+/* #2 — Dana duos: the wide duo (Voice vs Diagnosis) rebalances the
+   columns 5fr/7fr so the long Diagnosis column reflows shorter and the
+   short Voice column reflows taller; the intro becomes a duo too, so
+   "What Dana is" is no longer a narrow centred column. */
+@media (min-width: 760px) { .split-duo-wide { grid-template-columns: 5fr 7fr; } }
+
+/* #4 — stop forcing equal heights where they leave internal blanks:
+   brief grid, pricing cost grid, limits grid, and 2-col card grids size
+   to content. Plan/pack cards keep equal heights (CTAs aligned). */
+.grid.grid-2 { align-items: start; }
+.brief-grid, .cost-grid, .limit-grid { align-items: start; }
+
+/* #3 — tour: phones 300px -> 260px so the tall screenshots (menu, parts)
+   sit closer to their text columns; text enriched on steps 1, 4, 5. */
+.tour-step figure.photo img { max-width: 260px; }
+
+/* #5 — dark theme: body cards were near-flat #0A2119 on #03120D.
+   Surfaces lifted one step (dark --surface #0A2119 -> #0F2F21, borders
+   #14352A -> #1F4A37 in build_css), cards get a hairline top highlight
+   + soft shadow; dark body glows strengthened. */
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(900px 480px at 85% -5%, rgba(0,229,154,0.15), transparent 60%),
+    radial-gradient(700px 420px at 0% 30%, rgba(0,168,107,0.12), transparent 55%),
+    #03120D;
+}
+html[data-theme="dark"] .card, html[data-theme="dark"] .brief-item,
+html[data-theme="dark"] .cost-card, html[data-theme="dark"] .limit-grid p,
+html[data-theme="dark"] .stat-band > div, html[data-theme="dark"] .learn-card,
+html[data-theme="dark"] .topup-card, html[data-theme="dark"] .steps-strip .step,
+html[data-theme="dark"] .form-card {
+  box-shadow: 0 12px 28px rgba(0,0,0,0.38), inset 0 1px 0 rgba(0,229,154,0.09);
+}
+html[data-theme="dark"] #features .card:nth-child(3n) { background: #123B28; border-color: #26573F; }
+html[data-theme="dark"] .brief-item:nth-child(4) { background: #123B28; border-color: #26573F; }
+html[data-theme="dark"] .callout { border-left-color: #00E59A; }
+html[data-theme="dark"] .limit-grid p { border-left-color: #00E59A; }
