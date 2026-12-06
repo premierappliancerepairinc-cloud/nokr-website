@@ -794,3 +794,44 @@ html[data-theme="dark"] .limit-grid p { border-left-color: #00E59A; }
 /* #5 — dark theme: top-up prices were muted dark green (#006941) on the dark
    green tile surface. Bright emerald, matching the dark stat numerals. */
 html[data-theme="dark"] .topup-price { color: #00E59A; }
+/* ROUND 8 2026-12-06 (live-browser audit round 7: 8.5/10). Small focused fixes,
+   no rebuild. Visual only; supporting lines verbatim from each page's own copy
+   (Parts page for tour Step 4). */
+
+/* #1 — hero: NO CSS change. Verified by measurement in both the live Manrope
+   font and the local fallback, at 1920 and 1440, light and dark: the panel is
+   553px, the copy ends 24px above the panel bottom, the phones are the short
+   side (349px vs the 493px copy column) and the copy block is already centred
+   by the grid's align-items:center. The audit's 250-350px gap under the copy
+   does not reproduce locally in either font, and reducing the phone height
+   would only add empty green on the right (the panel height is copy-driven).
+   The pricing hero is a stacked text-only hero — the two-column mechanism
+   does not apply there, unchanged. A flex-centering rule for the copy block
+   was tried and reverted: it is redundant with align-items:center and only
+   added 19px of panel height (flex disables margin collapsing). The live
+   browser remains the judge for this item. */
+
+/* #3a — homepage pricing teaser: Plan 1's label is one line, Plans 2-3 two
+   (1/2/2 in both the live Manrope font and the local fallback — verified).
+   Reserve two lines for every label (3.3em = 2 x 1.65 line-height), so all
+   three cards' content ends at the same place and the CTA gaps match. */
+.plan-teaser .plan-label { min-height: 3.3em; }
+
+/* #3b — pricing page cards: the (label + Who it fits) line counts differ by
+   font (Manrope: 1+5 / 2+3 / 2+3; fallback: 1+4 / 2+3 / 2+3), so no fixed
+   min-height equalises both — distribute each card's slack across its blocks
+   instead (the round-7 pattern), with the CTA still at the card bottom.
+   The btn's margin-top:auto is removed for these cards: an auto margin would
+   swallow all the slack and defeat the distribution. */
+.plan-cards .plan-card { justify-content: space-between; }
+.plan-cards .plan-card .btn { margin-top: 0; }
+
+/* #3c — brief cards: the heading and its body are wrapped in .brief-text (see
+   the homepage markup), so the slack can never split a heading from its body.
+   The text block is centred in the leftover space (auto margins split the
+   slack above and below it) instead of space-between, which would dump all of
+   it between the stat and the heading (46px in the 24/7 card). Heading-to-body
+   is 8px in every card; the stat-to-heading and bottom gaps differ by at most
+   ~20px, split across two places instead of one. */
+.brief-item { justify-content: flex-start; }
+.brief-item .brief-text { margin-top: auto; margin-bottom: auto; }
