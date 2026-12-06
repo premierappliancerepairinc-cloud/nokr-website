@@ -586,12 +586,12 @@ html[data-theme="dark"] figure.photo img { background: #03120D; }
 @media (min-width: 760px) { .steps-strip { grid-template-columns: repeat(3, 1fr); } .steps-strip .step { flex-direction: column; } }
 
 /* #8 — tour steps: text left, screenshot right. */
-.tour-step { display: grid; gap: 8px 28px; align-items: start; margin: 2.4em 0; }
+.tour-step { display: grid; gap: 8px 28px; align-items: center; margin: 2.4em 0; }
 .tour-step h2 { margin-top: 0; }
 .tour-step figure.photo { margin: 0; }
 .tour-step figure.photo img { max-width: 460px; }
 .tour-step figure.photo figcaption { text-align: left; margin-left: 0; }
-@media (min-width: 760px) { .tour-step { grid-template-columns: 1fr 1fr; } .tour-step .tour-text { padding-top: 8px; } }
+@media (min-width: 760px) { .tour-step { grid-template-columns: 1fr 1fr; } }
 
 /* #9 — pricing rhythm: cost cards, top-up card, learn-more cards. */
 .cost-grid { display: grid; gap: 14px; margin: 1.4em 0; }
@@ -603,3 +603,29 @@ html[data-theme="dark"] figure.photo img { background: #03120D; }
 .learn-grid { gap: 14px; }
 .learn-card { padding: 18px 20px; }
 .learn-card h3 { margin: 0; font-size: 1.05rem; }
+
+/* ROUND 3 2026-12-06 (live-browser audit round 2: 7.5/10). Polish only:
+   Plan 3 descriptor trimmed to one short line; Dana duplicate dark shot
+   removed; tour steps vertically centred; job-card illustration de-repeated
+   + hero points balancing the left column; stronger light-theme hero glow
+   + tighter hero bottom; "12 plans" stat re-chunked. Visual only. */
+
+/* #3 — tour steps: text vertically centred against the tall phones. */
+.tour-step { align-items: center; }
+
+/* #4 — job-card hero: compact points list balances the left column. */
+.hero-points { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 10px; }
+.hero-points li { position: relative; padding-left: 28px; font-size: 0.98rem; }
+.hero-points li::before { content: "\2713"; position: absolute; left: 2px; top: 0; color: var(--green); font-weight: 800; }
+
+/* #5 — stronger light-theme hero glow + tighter hero bottom. */
+.hero-panel {
+  background:
+    radial-gradient(820px 420px at 88% -12%, rgba(0,229,154,0.7), transparent 50%),
+    radial-gradient(640px 340px at 8% 115%, rgba(0,229,154,0.65), transparent 50%),
+    radial-gradient(520px 260px at 50% 125%, rgba(0,168,107,0.55), transparent 55%),
+    linear-gradient(135deg, #006941 0%, #00794C 55%, #00A86B 100%);
+  padding-bottom: 30px;
+}
+.hero-phones::before { background: radial-gradient(closest-side, rgba(0,229,154,0.5), transparent 72%); }
+.hero-stats strong { white-space: nowrap; }
