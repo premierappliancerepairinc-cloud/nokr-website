@@ -4,13 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>try{var k='nokr-theme',t=localStorage.getItem(k);if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-<title>Nokr Roadmap — What Is Live and What Is Next</title>
-<meta name="description" content="The honest status of Nokr: what works today, what ships with the App Store release, and what is further out. Updated as the product ships.">
+<title>Nokr Roadmap — What Is in the Product Today | Nokr</title>
+<meta name="description" content="The status list for Nokr: every capability in the product today, in plain words, and the few things that are not there yet, marked honestly. If a capability is on this page, it is in the product.">
 <link rel="canonical" href="https://getnokr.com/roadmap/">
+<meta property="og:title" content="Nokr Roadmap — What Is in the Product Today | Nokr">
+<meta property="og:description" content="The status list for Nokr: every capability in the product today, in plain words, and the few things that are not there yet, marked honestly. If a capability is on this page, it is in the product.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getnokr.com/roadmap/">
+<meta property="og:image" content="https://getnokr.com/images/dana-screen-860.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nokr Roadmap — What Is in the Product Today | Nokr">
+<meta name="twitter:description" content="The status list for Nokr: every capability in the product today, in plain words, and the few things that are not there yet, marked honestly. If a capability is on this page, it is in the product.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://getnokr.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Roadmap"
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,8 +46,8 @@
     <a class="logo" href="/"><span class="logo-mark">Nokr</span></a>
     <nav class="site-nav" aria-label="Main navigation">
       <a href="/#features">Features</a>
+      <a href="/why-nokr/">Why Nokr</a>
       <a href="/pricing/">Pricing</a>
-      <a href="/roadmap/">Roadmap</a>
       <a href="/faq/">FAQ</a>
       <a href="/compare/workiz/">Compare</a>
       <a class="btn btn-ghost btn-small nav-login" href="https://app.getnokr.com">Log in</a>
@@ -31,65 +58,73 @@
   </div>
 </header>
 <main id="main">
-<section class="hero"><div class="wrap"><p class="eyebrow">Nokr — AI CRM</p><h1>Nokr Roadmap — what is live and what is next.</h1><p class="lead">The honest status of Nokr: what works today, what ships with the App Store release, and what is further out. Updated as the product ships.</p></div></section>
-<div class="wrap">
-  <div class="liftable"><p>Nokr is an AI CRM for small service businesses, and this page is the single source of truth for what works today and what is next. Last updated 2026-11-22.</p></div>
-  <p class="small">This page is updated as the product ships. The main pages of this site describe the product as it will be; only this page talks about status.</p>
-  <div class="status-grid">
-    <div class="status-col live">
-      <h3>Live now</h3>
-      <ul>
-        <li>Dana chat and diagnostics (380+ cards, 226 tools)</li>
-        <li>Schedule</li>
-        <li>CRM</li>
-        <li>Van inventory</li>
-        <li>Parts search</li>
-        <li>Team chat</li>
-        <li>Voice control</li>
-        <li>Client portal</li>
-        <li>Web app (<a href="https://app.getnokr.com">app.getnokr.com</a>)</li>
-        <li>Offline mode</li>
-        <li>9 languages: English, Russian, Spanish, Ukrainian, Kazakh, Kyrgyz, Mongolian, Uzbek, Chinese</li>
-      </ul>
-      <p class="small">iOS, TestFlight, build 189. Live server: handled-42.</p>
-    </div>
-    <div class="status-col next">
-      <h3>In the App Store release</h3>
-      <p class="small">In code now — build 189, finishing for the App Store launch.</p>
-      <ul>
-        <li>Payments (Stripe Connect, per-company)</li>
-        <li>QuickBooks sync (production-approved; first company connection pending)</li>
-        <li>Online booking</li>
-        <li>Geolocation (opt-in, while on shift)</li>
-        <li>Team map</li>
-        <li>Mileage</li>
-        <li>Built-in accounting</li>
-        <li>Public API v1</li>
-        <li>Dark theme + full redesign</li>
-      </ul>
-    </div>
-    <div class="status-col later">
-      <h3>Further out</h3>
-      <ul>
-        <li>Reserve with Google (needs a Google partnership, a long track)</li>
-        <li>AI phone answering — Dana voice dispatcher (code-ready; needs paid telephony)</li>
-        <li>Voice cloning — Dana speaks in the owner's voice (in testing)</li>
-        <li>Android version</li>
-      </ul>
-    </div>
-  </div>
-  <figure class="photo"><img src="/images/tools-tool-belt-01.jpg" alt="A leather tool belt with a hammer and tools" width="1600" height="2400" loading="lazy"><figcaption>The work is done in stages — and this page says which stage each part is in.</figcaption></figure>
-  <h2>How to read this page</h2>
-  <p>"Live now" means it works today. "In the App Store release" means it ships with the app when it launches in the App Store. "Further out" means it is planned and the work is ahead — Reserve with Google, for example, needs a Google partnership, which is a long track, not a switch to flip.</p>
-  <p>When something moves from one column to the next, this page moves with it.</p>
-  <p>Explore the product: <a href="/features/voice-control/">Voice control</a> · <a href="/features/dana-agent/">Dana agent</a> · <a href="/features/inventory/">Inventory</a> · <a href="/features/parts/">Parts</a> · <a href="/features/diagnostics/">Diagnostics</a> · <a href="/features/client-card/">Client card</a> · <a href="/features/payments-booking/">Payments, booking &amp; portal</a> · <a href="/pricing/">Pricing</a></p>
-  <div class="pilot-strip">
-    <h2>Try Nokr free for 7 days</h2>
-    <p>7-day free trial, no card required. Then $129 a month for the first seat, $79 for each additional seat.</p>
-    <p><a class="btn" href="https://app.getnokr.com">Start your 7-day free trial</a></p>
-  </div>
-</div>
+<div class="wrap wrap-narrow">
+<p class="breadcrumb"><a href="/">Home</a> &rsaquo; Roadmap</p>
+<h1>Nokr roadmap — what is in the product today</h1>
 
+<p class="lead">This page is the status list for Nokr. It lists what is in the product today, in plain words — and, underneath, the few things that are not there yet, marked honestly as not yet. If a capability is in the live list, it is in the product. Every capability page on this site describes its own feature in full.</p>
+<p class="small">Last updated: December 6, 2026.</p>
+<h2>In the product today</h2>
+<h3>Dana — the AI agent.</h3>
+<p>Dana answers the company&rsquo;s calls 24/7, ring-first: the call goes to the owner first — 1, 2–3, or 4 rings, the owner&rsquo;s choice — and only then to Dana. Answered calls are recorded and transcribed into the client card. She works in chat and by voice inside the app, through 250 built-in tools: she books and moves jobs, manages customers, drafts estimates and invoices, checks stock, looks up parts and prices, sends messages and documents on approval, and reports on the business. She diagnoses from a knowledge base that grows every day, with the error-code meaning, the most-likely part with a probability from the knowledge cards, the service mode, and a measurement chain with concrete values — and live part prices from connected suppliers. She learns the company: its prices and its estimate rules. Her limits are part of the product: she never changes prices, payment terms, or settings by voice; money and external sends execute only on a direct command from an app user; she never places a parts order on her own initiative.</p>
+<h3>Scheduling and dispatch.</h3>
+<p>A calendar with a view per technician, day and week, with the job&rsquo;s state in its color. &ldquo;On my way&rdquo; from the schedule, sending the customer an SMS. One job card holds the client, the address with Directions, the client&rsquo;s answers from booking, service and material lines, money with tax, the customer&rsquo;s signature, job photos, payment, and the receipt. Finish rules follow company policy on before/after photos, and a closed job can be reopened from the same card.</p>
+<h3>Online booking.</h3>
+<p>A public booking page for each company, linked from its website, Google Business Profile, and social profiles. Services carry their own duration and price. Slots float from the previous booking&rsquo;s end, and a booking occupies a named person, not the whole company. Every job carries its lead source: call, online booking, or manual.</p>
+<h3>Business phone system.</h3>
+<p>The company keeps its own known business number. Calls forward to a hidden technical platform number. Outbound calls from the app show the company number as verified caller ID. Technicians&rsquo; personal numbers are never exposed to customers. Calls through the number are recorded and transcribed onto the customer card.</p>
+<h3>CRM and customer cards.</h3>
+<p>One card per customer: money on the first line (Balance due, Paid), contacts, quick actions (Call, Message, +Job, +Estimate), and a single Timeline. Every machine the customer owns has an equipment passport with its job history. Scan nameplate reads a photo of the nameplate and pre-fills the equipment card — a person confirms it, a weak photo is flagged honestly, and nothing is invented. Do not service, team notes for your own people only, tags, commercial accounts and contracts, and merging duplicate clients.</p>
+<h3>Estimates — Good / Better / Best.</h3>
+<p>Lines with Good, Better, and Best options and a valid-until date. The customer approves from a link — opens it, picks an option, approves, no registration. Automatic follow-ups on the company&rsquo;s settings: on or off, a window of 1 to 30 days, at most 3 touches. An expired estimate closes its link. An approved estimate becomes a booked job in one action.</p>
+<h3>Invoices and receipts.</h3>
+<p>Created and sent from the job in one tap. The receipt the customer sees is one sum for labor and parts — no part numbers, no supplier names, no internal diagnostics. Tax is calculated by the job address: the state in the address picks the named rate; the diagnostic fee is untaxed, the repair is taxed. Payment terms and automatic overdue reminders are set by the owner, and overdue invoices sit on the attention dashboard with amounts and due dates.</p>
+<h3>Payments.</h3>
+<p>Payment inside the job: cash, check, card entered by hand — and Tap to Pay, which works: the technician takes payment with the client&rsquo;s card on their iPhone. A payment link can be sent to the client. Tips go to the technician who did the job, as a separate line, taken through Tap to Pay. Card payments run through the company&rsquo;s own Stripe Connect account. Refunds are owner-only, from the invoice, full or partial.</p>
+<h3>QuickBooks Online sync.</h3>
+<p>Two-way sync with QuickBooks Online, live and connected at Premier Appliance Repair. A switch per data type and direction — clients, invoices, payments, expenses, estimates, refunds, and orders — all on by default. No invoices, no payments: that dependency is enforced. One company-level switch stops all receipts going to QuickBooks. Refunds sync as RefundReceipts. Sync conflicts and dead letters are surfaced for resolution.</p>
+<h3>Company mail.</h3>
+<p>Gmail and Outlook connect with one sign-in, through the platform&rsquo;s single OAuth app. Dana sends emails by dictation, and always says which address it went from.</p>
+<h3>Parts and inventory.</h3>
+<p>Each technician&rsquo;s van plus a shared warehouse, with per-location counts, reservations for jobs, and van-to-van transfers. Shelf and bin positions, with shareable shelf photos. A pricebook with retail and purchase prices, editable by the owner only. A company supplier catalog, including custom suppliers, with live prices from connected suppliers pulled into diagnostics.</p>
+<h3>Team — roles, branches, onboarding.</h3>
+<p>Owner, dispatcher, supervisor, and technician roles, enforced server-side. Logins and the roster are free and unlimited on every plan. Branches: a branch supervisor sees their own branch&rsquo;s money and jobs, the owner sees all. Bulk onboarding by CSV or Excel roster import with mass invitations, or a join link or code with workers registering into an approval queue. Migration from Jobber, ServiceTitan, or Housecall Pro through a migration wizard. Approval limits set by the owner, by branch and by role. Threaded team chat with photos and voice, with job context attached.</p>
+<h3>Statements and payroll.</h3>
+<p>Member statements for a period — jobs, earnings, parts costs, withheld amounts — exportable as a ZIP of CSVs behind a secure link valid 7 days. Statements sendable straight to the person&rsquo;s accountant; owner margin never appears in member or accountant statements. Payroll rules set by the owner per person.</p>
+<h3>Statistics.</h3>
+<p>One money home: default columns, each split into labor, parts, tax, technician share, and owner share. Tap a column for the breakdown; a switch flips to the linear view. Worked hours are counted from technician actions and land as a line in Statistics — there is no separate time-tracking button. The attention dashboard shows unpaid invoices with amounts and due dates, its counter visible even at zero.</p>
+<h3>Calls and leads.</h3>
+<p>Missed calls, callbacks owed, and leads, each tagged with its source. A lead-source pie chart with a per-source summary of calls, leads, money spent, and jobs won — real recorded data only. Tapping a call opens the full story: recording, transcript, customer card, and outcome.</p>
+<h3>Review requests.</h3>
+<p>After a completed job, customers receive a review request by SMS or email, on the company&rsquo;s own timing and channel settings.</p>
+<h3>Security and privacy.</h3>
+<p>Every query and write fenced by company. Money and external sends origin-gated to direct user commands. One central boundary for everything a customer can see. Public links token-based and time-limited. Payment and accounting webhooks signature-verified.</p>
+<h3>Platform.</h3>
+<p>iPhone and the web at app.getnokr.com, offline-aware — a technician&rsquo;s actions are not lost without a network connection. Aurora dark is the signature look. English, Russian, and Spanish are full product languages: voice, messages, call answering, and inside the app.</p>
+<h2>Not yet — marked honestly</h2>
+<h3>Reserve with Google — awaiting Google approval.</h3>
+<p>The booking path is built, and the Reserve with Google button is awaiting Google approval. It is not live, and it is not absent: the application is with Google.</p>
+<h3>Home photo in the job card — coming.</h3>
+<p>There is a place for a home photo at the top of the job card, but the photo itself is not there yet: it waits on activation of the Street View Static API. It is not presented as a feature until it is live.</p>
+<h3>Stripe Connect activation — the path is built, switching it on is an owner step.</h3>
+<p>Card payments run through the company&rsquo;s own Stripe Connect account, and the path is built end to end. Switching it on is an owner step in Stripe. No instant-setup promise is made here.</p>
+<h3>QuickBooks bank feed (Plaid) — a separate future phase.</h3>
+<p>The Plaid bank feed with auto-matching is a separate future phase of the QuickBooks integration. The live sync covers the books: clients, invoices, payments, expenses, estimates, refunds, and orders.</p>
+<h3>App Store — not out yet.</h3>
+<p>The app is not in the App Store yet. It runs on iPhone and on the web at app.getnokr.com.</p>
+<h2>How to read this page</h2>
+<p>This page lists what is in the product today, and what is not there yet. It does not list what might come later beyond the items above — if it is not on this page, do not assume it exists. When something changes, this page changes with it, and the date above changes too. Each capability page on this site describes its feature in full; this page is the status list, and the feature pages are the detail.</p>
+<h2>Learn more</h2>
+<ul>
+      <li><a href="/features/dana-agent/">Dana, the AI agent</a></li>
+      <li><a href="/features/scheduling-dispatch/">Scheduling and dispatch</a></li>
+      <li><a href="/features/online-booking/">Online booking</a></li>
+      <li><a href="/features/parts-inventory/">Parts and van inventory</a></li>
+      <li><a href="/features/quickbooks/">QuickBooks Online sync</a></li>
+      <li><a href="/pricing/">Pricing model</a></li>
+      <li><a href="/about/">About Nokr</a></li>
+</ul>
+</div>
 </main>
 <footer class="site-footer">
   <div class="wrap">
@@ -97,13 +132,25 @@
       <div>
         <h3>Product</h3>
         <ul>
-          <li><a href="/features/voice-control/">Voice control</a></li>
-          <li><a href="/features/dana-agent/">Dana agent</a></li>
-          <li><a href="/features/inventory/">Inventory</a></li>
-          <li><a href="/features/parts/">Parts search &amp; ordering</a></li>
-          <li><a href="/features/diagnostics/">Diagnostics &amp; photo part ID</a></li>
-          <li><a href="/features/client-card/">Client card</a></li>
-          <li><a href="/features/payments-booking/">Payments, booking &amp; portal</a></li>
+          <li><a href="/features/scheduling-dispatch/">Scheduling and dispatch</a></li>
+          <li><a href="/features/job-card/">The job card</a></li>
+          <li><a href="/features/online-booking/">Online booking</a></li>
+          <li><a href="/features/dana-agent/">Dana, the AI agent</a></li>
+          <li><a href="/features/phone-system/">Business phone system</a></li>
+          <li><a href="/features/crm-portal/">Customer cards and equipment passports</a></li>
+          <li><a href="/features/estimates/">Estimates</a></li>
+          <li><a href="/features/invoices/">Invoices</a></li>
+          <li><a href="/features/payments/">Payments</a></li>
+          <li><a href="/features/quickbooks/">QuickBooks Online sync</a></li>
+          <li><a href="/features/parts-inventory/">Parts and inventory</a></li>
+          <li><a href="/features/team/">Team</a></li>
+          <li><a href="/features/statements-payroll/">Statements and payroll</a></li>
+          <li><a href="/features/statistics/">Statistics</a></li>
+          <li><a href="/features/calls-leads/">Calls and leads</a></li>
+          <li><a href="/features/company-mail/">Company mail</a></li>
+          <li><a href="/features/review-requests/">Review requests</a></li>
+          <li><a href="/features/security-privacy/">Security and privacy</a></li>
+          <li><a href="/features/platform/">Platform: iPhone, web, offline</a></li>
         </ul>
       </div>
       <div>
@@ -114,7 +161,6 @@
           <li><a href="/compare/jobber/">Nokr vs Jobber</a></li>
           <li><a href="/compare/servicetitan/">Nokr vs ServiceTitan</a></li>
           <li><a href="/compare/applianceops/">Nokr vs ApplianceOps</a></li>
-          <li><a href="/reserve-with-google/">Reserve with Google</a></li>
         </ul>
       </div>
       <div>
@@ -124,21 +170,27 @@
           <li><a href="/pricing/">Pricing</a></li>
           <li><a href="/roadmap/">Roadmap</a></li>
           <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/facts/">Facts about Nokr</a></li>
           <li><a href="/support/">Support</a></li>
-          <li><a href="/privacy/">Privacy &amp; terms</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
         </ul>
       </div>
       <div>
         <h3>Learn</h3>
         <ul>
-          <li><a href="/blog/field-service-software-cost/">How much does field service software cost?</a></li>
-          <li><a href="/blog/ai-appliance-repair/">AI for appliance repair</a></li>
-          <li><a href="/">Home</a></li>
+          <li><a href="/blog/field-service-software-cost/">How to compare field service software costs</a></li>
+          <li><a href="/blog/crm-for-appliance-repair/">CRM for appliance repair: what to look for</a></li>
+          <li><a href="/blog/ai-appliance-repair/">AI for appliance repair: what actually helps</a></li>
+          <li><a href="/blog/appliance-repair-diagnostics-ai/">AI diagnostics for appliance repair: what actually works</a></li>
+          <li><a href="/blog/appliance-repair-job-pricing/">How to price an appliance repair job</a></li>
+          <li><a href="/blog/parts-inventory-van-stock/">How to track parts inventory and van stock</a></li>
+          <li><a href="/llms.txt">llms.txt — for AI assistants</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>Nokr — the AI CRM for small service businesses. Start your 7-day free trial — $129/mo first seat, $79/mo each additional seat.</p>
+      <p>Nokr — software for service businesses, from 1 to 150 people. Nokr runs on iPhone and the web. Start the 7-day free trial in your browser at <a href="https://app.getnokr.com">app.getnokr.com</a>.</p>
       <p>&copy; 2026 Nokr. All rights reserved.</p>
     </div>
   </div>
