@@ -629,3 +629,46 @@ html[data-theme="dark"] figure.photo img { background: #03120D; }
 }
 .hero-phones::before { background: radial-gradient(closest-side, rgba(0,229,154,0.5), transparent 72%); }
 .hero-stats strong { white-space: nowrap; }
+
+/* ROUND 4 2026-12-06 (live-browser audit round 3: 8/10). Polish only:
+   Plan 3 Who-it-fits rewritten (no repeat); hero stats moved below the
+   panel as a full-width band + phones enlarged + panel tightened so the
+   panel ends near the phones; Dana body as two-column duos; tour phones
+   smaller + supporting lines from the feature pages; stat captions on
+   one line; dark-theme kicker contrast. Visual/copy-presentation only. */
+
+/* #2 — hero: the stats live below the panel as a full-width band (each
+   cell ~200px, so every caption fits on one line); the panel itself is
+   shorter and the phones are larger, so the panel ends near the phones.
+   The stronger light-theme glow from round 3 is kept. */
+.hero-stats-band { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; max-width: 860px; margin: 0 auto; }
+.hero-stats-band strong { display: block; font-family: "Manrope", "Inter", sans-serif; font-size: 1.7rem; font-weight: 800; color: var(--green); letter-spacing: -0.02em; line-height: 1.1; white-space: nowrap; }
+.hero-stats-band span { font-size: 0.85rem; color: var(--muted); line-height: 1.35; display: block; margin-top: 2px; }
+html[data-theme="dark"] .hero-stats-band strong { color: #00E59A; }
+.hero-foot-note { text-align: center; color: var(--muted); font-size: 0.95rem; margin: 18px 0 0; }
+.hero-foot-proof { text-align: center; color: var(--ink-soft); font-size: 0.95rem; margin: 6px 0 0; }
+.hero-foot-proof::before { content: "●  "; color: var(--green); font-size: 0.7rem; }
+html[data-theme="dark"] .hero-foot-proof::before { color: #00E59A; }
+@media (min-width: 900px) {
+  .hero-split { grid-template-columns: 0.85fr 1.15fr; gap: 48px; }
+  .hero-panel h1 { font-size: 2.4rem; }
+  .hero-panel { padding: 36px 40px 24px; }
+}
+@media (max-width: 640px) {
+  .hero-stats-band { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}
+
+/* #3 — Dana body: two-column duos break the single centred column; the
+   duos span the full wrap width (1080px), not the 740px prose column. */
+.split-duo { display: grid; gap: 10px 36px; margin: 1.8em 0; }
+.split-duo h2 { margin-top: 0; font-size: 1.35rem; }
+.split-duo > div > p:last-child { margin-bottom: 0; }
+@media (min-width: 760px) { .split-duo { grid-template-columns: 1fr 1fr; } }
+
+/* #4 — tour: smaller phones (460px -> 300px max-width). */
+.tour-step figure.photo img { max-width: 300px; }
+
+/* #5 — dark-theme contrast: brief-stat kickers ("Built live", "24/7",
+   "Tap to Pay") and stat-band numerals were dark green on dark green. */
+html[data-theme="dark"] .brief-stat { color: #00E59A; }
+html[data-theme="dark"] .stat-band strong { color: #00E59A; }
