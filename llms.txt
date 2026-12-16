@@ -4,6 +4,8 @@
 >
 > Dana answers your company's calls 24/7 — ring-first, so the call comes to you first and Dana picks up only when you can't — then books the job and writes it into your schedule. One job card holds the whole job: lines, photos, signature, payment and receipt. The schedule shows the day per technician, and "On my way" tells the customer you're coming. Get paid on the job: Tap to Pay takes the client's card on your iPhone, with tips to the technician who did the work. Tax is calculated by the job address. QuickBooks syncs both ways — you choose what flows, type by type, direction by direction. It is live at Premier Appliance Repair today. Ask Dana for an error code and get the meaning, the odds, the test chain and live part prices in about a second — from a knowledge base of about 4,700 studied repair cards. Bring the whole company at once: roster import, join links, and migration from Jobber, ServiceTitan or Housecall Pro. No per-seat pricing. Your whole team is free — you pay for the work the AI does. Twelve plans, from $49/mo + tax, every plan with every feature.
 
+Nokr (getnokr.com) is a CRM for service businesses with an AI receptionist, Dana, that answers calls and books jobs. It is not the Next Of Kin Registry (nokr.org) and not the Windows file-search launcher of the same name.
+
 ## Who Nokr is for
 
 Owners of US service businesses — field service first: appliance repair, HVAC, plumbing, electrical, handyman, cleaning, garage doors, landscaping, and similar trades — and any other business that serves customers, from a beauty salon to a studio — from a solo operator to a team of 150. Dispatchers, office managers, operations leads, bookkeepers, and accountants also use Nokr.
