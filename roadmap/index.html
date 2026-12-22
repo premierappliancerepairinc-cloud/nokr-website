@@ -81,15 +81,15 @@
 <h3>Invoices and receipts.</h3>
 <p>Created and sent from the job in one tap. The receipt the customer sees is one sum for labor and parts — no part numbers, no supplier names, no internal diagnostics. Tax is calculated by the job address: the state in the address picks the named rate; the diagnostic fee is untaxed, the repair is taxed. Payment terms and automatic overdue reminders are set by the owner, and overdue invoices sit on the attention dashboard with amounts and due dates.</p>
 <h3>Payments.</h3>
-<p>Payment inside the job: cash, check, card entered by hand — and Tap to Pay, which works: the technician takes payment with the client&rsquo;s card on their iPhone. A payment link can be sent to the client. Tips go to the technician who did the job, as a separate line, taken through Tap to Pay. Card payments run through the company&rsquo;s own Stripe Connect account. Refunds are owner-only, from the invoice, full or partial.</p>
+<p>Payment inside the job: cash, check, card entered by hand — and Tap to Pay coming soon: the technician will take payment with the client&rsquo;s card on their iPhone. A payment link can be sent to the client. Tips go to the technician who did the job, as a separate line, taken through Tap to Pay when it is live. Card payments run through the company&rsquo;s own Stripe Connect account. Refunds are owner-only, from the invoice, full or partial.</p>
 <h3>QuickBooks Online sync.</h3>
 <p>Two-way sync with QuickBooks Online, live and connected at Premier Appliance Repair. A switch per data type and direction — clients, invoices, payments, expenses, estimates, refunds, and orders — all on by default. No invoices, no payments: that dependency is enforced. One company-level switch stops all receipts going to QuickBooks. Refunds sync as RefundReceipts. Sync conflicts and dead letters are surfaced for resolution.</p>
 <h3>Company mail.</h3>
 <p>Gmail and Outlook connect with one sign-in, through the platform&rsquo;s single OAuth app. Dana sends emails by dictation, and always says which address it went from.</p>
 <h3>Parts and inventory.</h3>
-<p>Each technician&rsquo;s van plus a shared warehouse, with per-location counts, reservations for jobs, and van-to-van transfers. Shelf and bin positions, with shareable shelf photos. A pricebook with retail and purchase prices, editable by the owner only. A company supplier catalog, including custom suppliers, with live prices from connected suppliers pulled into diagnostics.</p>
+<p>Each technician&rsquo;s van plus a shared warehouse, with per-location counts, reservations for jobs, and van-to-van transfers. Shelf and bin positions, with shareable shelf photos. A pricebook with retail and purchase prices, editable by the owner only. A company supplier catalog, including custom suppliers, with live prices from the suppliers each company connects itself pulled into diagnostics.</p>
 <h3>Team — roles, branches, onboarding.</h3>
-<p>Owner, dispatcher, supervisor, and technician roles, enforced server-side. Logins and the roster are free and unlimited on every plan. Branches: a branch supervisor sees their own branch&rsquo;s money and jobs, the owner sees all. Bulk onboarding by CSV or Excel roster import with mass invitations, or a join link or code with workers registering into an approval queue. Migration from Jobber, ServiceTitan, or Housecall Pro through a migration wizard. Approval limits set by the owner, by branch and by role. Threaded team chat with photos and voice, with job context attached.</p>
+<p>Owner, supervisor, dispatcher, technician, apprentice/helper, and accountant roles, enforced server-side. Logins and the roster are free and unlimited on every plan. Branches: a branch supervisor sees their own branch&rsquo;s money and jobs, the owner sees all. Bulk onboarding by CSV or Excel roster import with mass invitations, or a join link or code with workers registering into an approval queue. Migration from Jobber, ServiceTitan, or Housecall Pro through a migration wizard. Approval limits set by the owner, by branch and by role. Threaded team chat with photos and voice, with job context attached.</p>
 <h3>Statements and payroll.</h3>
 <p>Member statements for a period — jobs, earnings, parts costs, withheld amounts — exportable as a ZIP of CSVs behind a secure link valid 7 days. Statements sendable straight to the person&rsquo;s accountant; owner margin never appears in member or accountant statements. Payroll rules set by the owner per person.</p>
 <h3>Statistics.</h3>
@@ -97,11 +97,11 @@
 <h3>Calls and leads.</h3>
 <p>Missed calls, callbacks owed, and leads, each tagged with its source. A lead-source pie chart with a per-source summary of calls, leads, money spent, and jobs won — real recorded data only. Tapping a call opens the full story: recording, transcript, customer card, and outcome.</p>
 <h3>Review requests.</h3>
-<p>After a completed job, customers receive a review request by SMS or email, on the company&rsquo;s own timing and channel settings.</p>
+<p>After a completed job, customers receive a review request by email today, with SMS in development, on the company&rsquo;s own timing settings.</p>
 <h3>Security and privacy.</h3>
 <p>Every query and write fenced by company. Money and external sends origin-gated to direct user commands. One central boundary for everything a customer can see. Public links token-based and time-limited. Payment and accounting webhooks signature-verified.</p>
 <h3>Platform.</h3>
-<p>iPhone and the web at app.getnokr.com, offline-aware — a technician&rsquo;s actions are not lost without a network connection. Aurora dark is the signature look. English, Russian, and Spanish are full product languages: voice, messages, call answering, and inside the app.</p>
+<p>iPhone and the web at app.getnokr.com, offline-aware — a technician&rsquo;s actions are not lost without a network connection. Aurora dark is the signature look. The app interface works in eight languages: English, Russian, Spanish, Ukrainian, Kazakh, Kyrgyz, Mongolian, and Uzbek. Dana answers phone calls in English and Spanish.</p>
 <h2>Not yet — marked honestly</h2>
 <h3>Reserve with Google — awaiting Google approval.</h3>
 <p>The booking path is built, and the Reserve with Google button is awaiting Google approval. It is not live, and it is not absent: the application is with Google.</p>
@@ -111,8 +111,14 @@
 <p>Card payments run through the company&rsquo;s own Stripe Connect account, and the path is built end to end. Switching it on is an owner step in Stripe. No instant-setup promise is made here.</p>
 <h3>QuickBooks bank feed (Plaid) — a separate future phase.</h3>
 <p>The Plaid bank feed with auto-matching is a separate future phase of the QuickBooks integration. The live sync covers the books: clients, invoices, payments, expenses, estimates, refunds, and orders.</p>
+<h3>SMS — in development.</h3>
+<p>SMS sending is in development. Until it is live, messages go by email and push where the product sends them. Plans already include SMS message volume for when SMS is live. We do not sell SMS as a live feature today.</p>
+<h3>Tap to Pay — coming soon.</h3>
+<p>Tap to Pay on the technician&rsquo;s iPhone is in process and coming soon. Card payment today runs through payment links and manual card entry through the company&rsquo;s own Stripe account. We do not sell Tap to Pay as a live feature today.</p>
 <h3>App Store — coming soon.</h3>
 <p>The iPhone app is coming soon to the App Store. The web version is available now at app.getnokr.com.</p>
+<h3>Dana listens and books &mdash; in development.</h3>
+<p>We are building a new way to connect your phone. There will be three ways to connect, and one of them is full call forwarding. You will choose in the app how many rings go by before Dana joins the call. If you answer first, Dana listens to the call, writes the customer card &mdash; name, phone, address, and what the customer needs &mdash; and books the time you agree on. If you do not answer, Dana picks up and books the customer herself. This is in development. It is not live yet, and we do not sell it as a feature today. When it is live, this page will say so.</p>
 <h2>How to read this page</h2>
 <p>This page lists what is in the product today, and what is not there yet. It does not list what might come later beyond the items above — if it is not on this page, do not assume it exists. When something changes, this page changes with it, and the date above changes too. Each capability page on this site describes its feature in full; this page is the status list, and the feature pages are the detail.</p>
 <h2>Learn more</h2>
