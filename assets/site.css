@@ -593,7 +593,7 @@ html[data-theme="dark"] figure.photo img { background: #03120D; }
 .tour-step figure.photo figcaption { text-align: left; margin-left: 0; }
 @media (min-width: 760px) { .tour-step { grid-template-columns: 1fr 1fr; } }
 
-/* #9 — pricing rhythm: cost cards, top-up card, learn-more cards. */
+/* #9 — pricing rhythm: cost cards, extra usage card, learn-more cards. */
 .cost-grid { display: grid; gap: 14px; margin: 1.4em 0; }
 .cost-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 18px 20px; }
 .cost-card p { margin: 0; }
@@ -608,7 +608,7 @@ html[data-theme="dark"] figure.photo img { background: #03120D; }
    Plan 3 descriptor trimmed to one short line; Dana duplicate dark shot
    removed; tour steps vertically centred; job-card illustration de-repeated
    + hero points balancing the left column; stronger light-theme hero glow
-   + tighter hero bottom; "12 plans" stat re-chunked. Visual only. */
+   + tighter hero bottom; "17 plans" stat re-chunked. Visual only. */
 
 /* #3 — tour steps: text vertically centred against the tall phones. */
 .tour-step { align-items: center; }
@@ -737,7 +737,7 @@ html[data-theme="dark"] .limit-grid p { border-left-color: #00E59A; }
    invoices + payments feature cards for card 3). */
 .brief-item p + p { margin-top: 0.7em; }
 
-/* #3 — top-up box: the list occupied only the left ~50% of the box. The
+/* #3 — extra usage box: the list occupied only the left ~50% of the box. The
    four packs become a 4-tile grid with big prices — same numbers, same
    labels, no new content. */
 .topup-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
@@ -785,13 +785,13 @@ html[data-theme="dark"] .limit-grid p { border-left-color: #00E59A; }
 #features .card-cta { justify-content: flex-start; }
 #features .card-cta p:last-child { margin-top: auto; }
 
-/* #4 — top-up tiles: the Telephony amount wraps to two lines and sets the row
+/* #4 — extra usage tiles: the Telephony amount wraps to two lines and sets the row
    height; the first three tiles had ~43px of empty space below their prices.
    A two-line min-height on the amount (17px x 1.65 x 2 = 3.3em) aligns all
    prices and trims that void while keeping the tiles equal height. */
 .topup-amount { min-height: 3.3em; }
 
-/* #5 — dark theme: top-up prices were muted dark green (#006941) on the dark
+/* #5 — dark theme: extra usage prices were muted dark green (#006941) on the dark
    green tile surface. Bright emerald, matching the dark stat numerals. */
 html[data-theme="dark"] .topup-price { color: #00E59A; }
 /* ROUND 8 2026-12-06 (live-browser audit round 7: 8.5/10). Small focused fixes,
@@ -835,3 +835,26 @@ html[data-theme="dark"] .topup-price { color: #00E59A; }
    ~20px, split across two places instead of one. */
 .brief-item { justify-content: flex-start; }
 .brief-item .brief-text { margin-top: auto; margin-bottom: auto; }
+
+/* Pricing ladder C 2026-12-21: quiet half-plans, price anchor, show-more. */
+.plan-card-quiet { background: var(--bg-soft); border-color: var(--line); box-shadow: none; color: var(--muted); }
+.plan-card-quiet .plan-name, .plan-card-quiet .price-num { color: var(--muted); }
+.plan-card-quiet .plan-label { color: var(--muted); font-weight: 500; }
+.plan-guide { color: var(--muted); font-weight: 700; margin: 0 0 10px; }
+.price-anchor { background: var(--green-soft); border: 1px solid var(--green-line); border-radius: var(--radius-sm); padding: 14px 16px; }
+#more-plans[hidden] { display: none; }
+.grid-2 { display: grid; gap: 18px; }
+@media (min-width: 760px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
+
+/* Batch 2 2026-12-22: checkmark wall, large-company block, calculator. */
+.wall-wrap { overflow-x: auto; }
+table.wall { min-width: 860px; }
+table.wall td.wall-yes { background: var(--green-soft); font-weight: 700; }
+table.wall td.wall-no { color: var(--muted); }
+.included-strip { background: linear-gradient(135deg, #006941 0%, #00794C 55%, #00A86B 100%); color: #fff; border-radius: var(--radius); padding: 22px 24px; margin: 22px 0; }
+.included-strip h3 { color: #fff; margin-top: 0; }
+.included-strip ul { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 12px 0; }
+.included-strip li { background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.35); border-radius: 999px; padding: 5px 12px; font-size: 0.92rem; }
+.large-block { background: var(--green-soft); border: 1px solid var(--green-line); border-radius: var(--radius); padding: 24px 26px; margin: 26px 0; }
+.large-block h2 { margin-top: 0.2em; }
+.form-card input { font-size: 1.05rem; padding: 12px; width: 100%; max-width: 340px; }
