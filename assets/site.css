@@ -847,7 +847,9 @@ html[data-theme="dark"] .topup-price { color: #00E59A; }
 @media (min-width: 760px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
 
 /* Batch 2 2026-12-22: checkmark wall, large-company block, calculator. */
-.wall-wrap { overflow-x: auto; }
+.wall-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.wall-hint { display: none; }
+@media (max-width: 900px) { .wall-hint { display: block; color: var(--muted); font-size: 0.9rem; margin: 0 0 8px; } }
 table.wall { min-width: 860px; }
 table.wall td.wall-yes { background: var(--green-soft); font-weight: 700; }
 table.wall td.wall-no { color: var(--muted); }
