@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var k='nokr-theme',t=localStorage.getItem(k);if(!t)t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<title>Connect Stripe in Nokr — Step by Step, Without Paid Extras | Nokr</title>
+<meta name="description" content="How to connect your company Stripe account in Nokr: Settings, Company, Set up payments. Choose free Radar Lite, skip Climate, say Not right now to Stripe Tax, and check the review screen before you submit.">
+<link rel="canonical" href="https://getnokr.com/help/connect-stripe/">
+<meta property="og:title" content="Connect Stripe in Nokr — Step by Step, Without Paid Extras | Nokr">
+<meta property="og:description" content="How to connect your company Stripe account in Nokr: Settings, Company, Set up payments. Choose free Radar Lite, skip Climate, say Not right now to Stripe Tax, and check the review screen before you submit.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getnokr.com/help/connect-stripe/">
+<meta property="og:image" content="https://getnokr.com/images/dana-screen-860.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Connect Stripe in Nokr — Step by Step, Without Paid Extras | Nokr">
+<meta name="twitter:description" content="How to connect your company Stripe account in Nokr: Settings, Company, Set up payments. Choose free Radar Lite, skip Climate, say Not right now to Stripe Tax, and check the review screen before you submit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://getnokr.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Support",
+      "item": "https://getnokr.com/support/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Connect Stripe"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Where do I start connecting Stripe in Nokr?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Nokr: Settings, then Company, then Set up payments, then Connect. If you started before, the button says Resume setup and continues where you stopped."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which email should I use in Stripe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your company's own email, the mailbox your company reads every day. Not a Nokr platform email. Stripe sends security messages, payout notices and questions to this address."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Radar Standard or Radar Lite?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Radar Lite. On the fraud protection screen, tap the small link at the bottom: Use baseline fraud protection with Radar Lite (included). Standard, Plus and Pro are paid plans charged on your transactions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I turn on Climate contributions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not during setup. Climate is a voluntary donation of 0.5 to 1.5 percent of your revenue on every card payment. Tap Skip or set it Off. You can decide later, on purpose."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I turn on Stripe tax calculation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Tap Not right now. Nokr already calculates tax on your invoices by the job address and your company's tax rates, so a second paid tax service only duplicates it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "I submitted, but Nokr still says Not connected. Is that normal?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. After you submit, Stripe checks your details. Nokr may still show Not connected with a note that details are with Stripe for review. Card payments turn on after Stripe finishes the check."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Nokr see my bank account or personal details?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The owner enters representative details and the payout bank account personally, in Stripe's own secure form. Nokr does not see them. Never send these details by email or chat."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="/"><span class="logo-mark">Nokr</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/#features">Features</a>
+      <a href="/why-nokr/">Why Nokr</a>
+      <a href="/pricing/">Pricing</a>
+      <a href="/faq/">FAQ</a>
+      <a href="/compare/workiz/">Compare</a>
+      <a class="btn btn-ghost btn-small nav-login" href="https://app.getnokr.com">Log in</a>
+      <a class="btn btn-small nav-cta" href="https://app.getnokr.com">Start free trial</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Open menu">&#9776;</button>
+  </div>
+</header>
+<main id="main">
+<div class="wrap wrap-wide">
+<p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/support/">Support</a> &rsaquo; Connect Stripe</p>
+<section class="page-hero page-hero-text"><p class="eyebrow">Help</p><h1>Connect Stripe in Nokr — and do not sign up for extras</h1><div class="hero-actions"><a class="btn btn-xl" href="https://app.getnokr.com">Start free trial</a></div></section>
+<div class="prose">
+
+
+<style>
+.st-fig{margin:18px 0 22px}
+.st-screen{border:2px solid var(--line);border-radius:16px;background:var(--surface);padding:18px;max-width:560px;box-shadow:var(--shadow-sm)}
+.st-screen .st-kicker{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 6px}
+.st-screen .st-title{font-size:1.15rem;font-weight:800;margin:0 0 12px;color:var(--ink)}
+.st-row{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:8px 0;color:var(--ink)}
+.st-row .st-sub{display:block;font-size:.85rem;color:var(--muted)}
+.st-btn{display:block;text-align:center;border-radius:10px;padding:12px;margin:10px 0;font-weight:700}
+.st-btn-big{background:var(--bg-soft);color:var(--muted);border:2px solid #C0392B}
+.st-btn-good{background:#006941;color:#fff;border:2px solid #006941}
+.st-link-good{display:block;text-align:center;color:#006941;font-weight:800;text-decoration:underline;border:2px solid #006941;border-radius:10px;padding:10px;margin:10px 0;background:var(--green-soft)}
+html[data-theme="dark"] .st-link-good{color:#00E59A;border-color:#00E59A}
+.st-tag{font-size:.78rem;font-weight:800;border-radius:999px;padding:3px 10px;white-space:nowrap}
+.st-tag-good{background:#006941;color:#fff}
+.st-tag-bad{background:#C0392B;color:#fff}
+.st-off{font-weight:800;color:#006941}
+html[data-theme="dark"] .st-off{color:#00E59A}
+.st-fig figcaption{font-size:.88rem;color:var(--muted);margin-top:8px;max-width:560px}
+.st-warn{border-left:5px solid #C0392B;background:var(--bg-soft);border-radius:0 12px 12px 0;padding:12px 16px;margin:16px 0}
+.st-good{border-left:5px solid #006941;background:var(--bg-soft);border-radius:0 12px 12px 0;padding:12px 16px;margin:16px 0}
+</style>
+
+<p class="lead">Short answer: in Nokr go to <strong>Settings &rarr; Company &rarr; Set up payments &rarr; Connect</strong> (or <strong>Resume setup</strong>). Stripe then asks about your company. On three screens Stripe also offers paid extras. You do not need them. Choose the free <strong>Radar Lite</strong> link at the bottom, <strong>Skip</strong> Climate, and <strong>Not right now</strong> for tax calculation. This page shows each screen.</p>
+<p>Card payments in Nokr run through your company&rsquo;s own Stripe account. The money is yours, the account is yours. Connecting it is an owner step: only the owner should do it, because Stripe asks for personal details and the bank account for payouts.</p>
+<p>The pictures on this page are simple illustrations of the screens, drawn by us with example words like &ldquo;Your Company&rdquo;. They are not screenshots, and they hold no real company data. <strong>Green means: tap this. Red means: do not tap this.</strong> Stripe can change its screens, so always read the words on your screen before you tap.</p>
+<div class="st-warn"><p><strong>The three traps on the way.</strong> Stripe shows paid options as big buttons and the free choice as a small link. If you tap the big buttons without reading, you can end up paying for fraud protection on every transaction, giving away a share of your revenue, and paying for tax calculation that Nokr already does. Steps 7, 8 and 9 below show how to pass each screen.</p></div>
+<h2>Step 1. Start in Nokr</h2>
+<p>Open Nokr and go to <strong>Settings &rarr; Company &rarr; Set up payments</strong>. Tap <strong>Connect</strong>. If you started before and did not finish, the button says <strong>Resume setup</strong> — tap it and continue where you stopped.</p>
+<figure class="st-fig"><div class="st-screen" role="img" aria-label="Illustration of the Nokr settings path: Settings, Company, Set up payments, with a green Connect button.">
+<p class="st-kicker">In Nokr</p><p class="st-title">Set up payments</p>
+<div class="st-row"><span>Settings &rarr; Company</span></div>
+<div class="st-row"><span>Payments<span class="st-sub">Your Company</span></span><span class="st-tag st-tag-bad">Not connected</span></div>
+<span class="st-btn st-btn-good">&#10003; Tap this: Connect / Resume setup</span>
+</div><figcaption>Illustration, not a screenshot. Start here, inside Nokr.</figcaption></figure>
+<h2>Step 2. Your company email and legal name</h2>
+<p>Stripe asks for an email. Use <strong>your company&rsquo;s own email</strong> — the mailbox your company reads every day. Do not use a Nokr platform email. Stripe sends security messages, payout notices and questions about your account to this address, and your company must be the one who gets them.</p>
+<p>Then enter the <strong>legal name of your company and its type</strong> exactly as they are in your company documents — for example, the full LLC name if you have an LLC. If Stripe asks for a DBA (&ldquo;doing business as&rdquo; name), enter it only if your company officially has one. If it does not, leave that field empty.</p>
+<h2>Step 3. Describe what your company does</h2>
+<p>Stripe asks what you sell. Write it in plain words, in three parts:</p>
+<ul>
+<li><strong>What your company does</strong> — for example: &ldquo;We repair appliances in customers&rsquo; homes&rdquo; or &ldquo;We clean homes and offices&rdquo;.</li>
+<li><strong>Where you work</strong> — the city or area your company serves.</li>
+<li><strong>When the customer pays</strong> — for example: &ldquo;The customer pays at the time of the service, by card through a payment link or in person.&rdquo;</li>
+</ul>
+<p>Example structure, with your own words in place of the brackets: &ldquo;[Your Company] provides [your service] in [your area]. Customers book a visit, we do the work at their address, and the customer pays when the work is done.&rdquo; Keep it short and true. Do not copy another company&rsquo;s text.</p>
+<h2>Step 4. Representative details and the payout bank account</h2>
+<p>Stripe asks who represents the company and where to send the money. <strong>The owner enters these details personally, in Stripe&rsquo;s own secure form.</strong> Nokr does not see them and cannot fill them in for you. Never send these details to anyone by email or chat — not to us, not to anyone. If a screen outside Stripe asks for them, stop.</p>
+<h2>Step 5. Payouts: Automatic, daily</h2>
+<p>When Stripe asks how payouts should work, choose <strong>Automatic</strong> and <strong>daily</strong>. Then money from card payments goes to your company bank account on its own, every day, without you asking each time.</p>
+<h2>Step 6. Statement descriptor: your company name</h2>
+<p>The statement descriptor is the text your customer sees on their bank statement. Put <strong>your company name</strong> there — the name the customer knows you by. If the customer sees a name they do not know, they may think the charge is fraud and dispute it. A clear name prevents that phone call.</p>
+<figure class="st-fig"><div class="st-screen" role="img" aria-label="Illustration of payout settings: Automatic, daily, and a statement descriptor with your company name, all marked green.">
+<p class="st-kicker">In Stripe</p><p class="st-title">Payouts</p>
+<div class="st-row"><span>Payout schedule<span class="st-sub">Automatic &middot; daily</span></span><span class="st-tag st-tag-good">&#10003; Choose this</span></div>
+<div class="st-row"><span>Statement descriptor<span class="st-sub">YOUR COMPANY</span></span><span class="st-tag st-tag-good">&#10003; Your name</span></div>
+</div><figcaption>Illustration, not a screenshot. Automatic daily payouts, and your company name on the customer&rsquo;s bank statement.</figcaption></figure>
+<h2>Step 7. Fraud protection: take the free Radar Lite link at the bottom</h2>
+<p>This is the first trap. Stripe shows a big button for <strong>Radar Standard</strong>. Standard, Plus and Pro are <strong>paid</strong> plans, charged on your transactions. The free choice is a small link at the bottom of the screen: <strong>&ldquo;Use baseline fraud protection with Radar Lite (included)&rdquo;</strong>.</p>
+<div class="st-good"><p><strong>Tap:</strong> the small link at the bottom — &ldquo;Use baseline fraud protection with Radar Lite (included)&rdquo;. Included means it is already part of your account. It costs nothing extra.</p></div>
+<div class="st-warn"><p><strong>Do not tap:</strong> the big Radar Standard button, and do not choose Plus or Pro. <strong>Cost of the mistake:</strong> a paid charge on your card transactions, month after month, for protection you did not ask for. You can always add a paid plan later if you decide you need it. You cannot get back money already charged.</p></div>
+<figure class="st-fig"><div class="st-screen" role="img" aria-label="Illustration of the fraud protection screen: a big grey Radar Standard button marked do not tap, and a small green Radar Lite included link at the bottom marked tap this.">
+<p class="st-kicker">In Stripe</p><p class="st-title">Fraud protection</p>
+<span class="st-btn st-btn-big">&#10007; Do not tap: Radar Standard (paid)</span>
+<div class="st-row"><span>Radar Plus / Pro<span class="st-sub">Paid plans</span></span><span class="st-tag st-tag-bad">&#10007; Do not choose</span></div>
+<span class="st-link-good">&#10003; Tap this, at the bottom: Use baseline fraud protection with Radar Lite (included)</span>
+</div><figcaption>Illustration, not a screenshot. The free choice is the small link at the bottom. The big button is the paid one.</figcaption></figure>
+<h2>Step 8. Climate contributions: Skip</h2>
+<p>Next, Stripe may offer <strong>Climate contributions</strong>: your company gives a share of its revenue to climate projects. It is a voluntary donation of <strong>0.5&ndash;1.5% of your revenue</strong> — on every payment, for as long as it stays on. It may be a good cause, but it is your money and your choice, not a step you must take to accept cards.</p>
+<div class="st-good"><p><strong>Tap:</strong> <strong>Skip</strong>, or set it to <strong>Off</strong>.</p></div>
+<div class="st-warn"><p><strong>Do not tap:</strong> the button that turns Climate on or agrees to a percentage. <strong>Cost of the mistake:</strong> 0.5&ndash;1.5% of everything you earn by card goes away automatically. On a busy month that is real money, taken before you ever see it.</p></div>
+<figure class="st-fig"><div class="st-screen" role="img" aria-label="Illustration of the Climate screen: a big button to give a percentage of revenue marked do not tap, and a green Skip choice.">
+<p class="st-kicker">In Stripe</p><p class="st-title">Climate contributions</p>
+<span class="st-btn st-btn-big">&#10007; Do not tap: Give 1% of revenue</span>
+<span class="st-link-good">&#10003; Tap this: Skip / Off</span>
+</div><figcaption>Illustration, not a screenshot. Climate is a voluntary donation of a share of your revenue. Skip it here; you can decide later, on purpose.</figcaption></figure>
+<h2>Step 9. Tax calculation: Not right now</h2>
+<p>Stripe may then offer tax calculation. <strong>Nokr already calculates tax on your invoices</strong>, by the job address and your company&rsquo;s tax rates. You do not need a second system doing the same job.</p>
+<div class="st-good"><p><strong>Tap:</strong> <strong>&ldquo;Not right now&rdquo;</strong>.</p></div>
+<div class="st-warn"><p><strong>Do not tap:</strong> the button that turns Stripe tax calculation on. <strong>Cost of the mistake:</strong> you pay for a second tax service, and two systems can disagree about the tax on the same invoice.</p></div>
+<figure class="st-fig"><div class="st-screen" role="img" aria-label="Illustration of the tax calculation screen: a big turn-on button marked do not tap, and a green Not right now choice.">
+<p class="st-kicker">In Stripe</p><p class="st-title">Tax calculation</p>
+<span class="st-btn st-btn-big">&#10007; Do not tap: Turn on tax calculation (paid)</span>
+<span class="st-link-good">&#10003; Tap this: Not right now</span>
+</div><figcaption>Illustration, not a screenshot. Nokr calculates tax on your invoices. Say &ldquo;Not right now&rdquo; here.</figcaption></figure>
+<h2>Step 10. Review and submit: check three lines</h2>
+<p>Before you submit, Stripe shows a review screen. Read it. Three lines must say exactly this:</p>
+<ul>
+<li><strong>Radar Lite — Included</strong> (not Standard, Plus or Pro)</li>
+<li><strong>Tax monitoring — Off</strong></li>
+<li><strong>Climate commitment — Off</strong></li>
+</ul>
+<p>If any line says something else, go back and fix that step. Only when all three lines are right, tap <strong>Agree and submit</strong>.</p>
+<figure class="st-fig"><div class="st-screen" role="img" aria-label="Illustration of the review screen: Radar Lite Included, Tax monitoring Off, Climate commitment Off, and a green Agree and submit button.">
+<p class="st-kicker">In Stripe</p><p class="st-title">Review and submit</p>
+<div class="st-row"><span>Fraud protection</span><span class="st-off">Radar Lite (Included)</span></div>
+<div class="st-row"><span>Tax monitoring</span><span class="st-off">Off</span></div>
+<div class="st-row"><span>Climate commitment</span><span class="st-off">Off</span></div>
+<span class="st-btn st-btn-good">&#10003; Then tap: Agree and submit</span>
+</div><figcaption>Illustration, not a screenshot. Check the three lines first. Then submit.</figcaption></figure>
+<h2>Step 11. After you submit: Stripe checks your details</h2>
+<p>After you submit, Stripe checks your company details. This takes some time. In Nokr the status may still show <strong>Not connected</strong>, with a note that your <strong>details are with Stripe for review</strong>. That is normal. It does not mean you did something wrong, and you do not need to start again. Card payments turn on after Stripe finishes the check. If Stripe needs more information, it writes to your company email — one more reason that email in Step 2 must be your own.</p>
+<h2>What this connection gives you</h2>
+<p>Once Stripe approves the account, customers can pay by card through payment links sent from the job, and card payments run through your company&rsquo;s own Stripe account. See <a href="/features/payments/">payments in Nokr</a> and <a href="/features/invoices/">invoices and receipts</a>. Honest lines: Tap to Pay on the technician&rsquo;s iPhone is coming soon, not live today, and SMS sending in Nokr is still in development, so messages go by email today.</p>
+<h2>Questions</h2>
+<div class="faq-list">
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Where do I start connecting Stripe in Nokr?</button><div class="faq-a"><p>In Nokr: Settings, then Company, then Set up payments, then Connect. If you started before, the button says Resume setup and continues where you stopped.</p></div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Which email should I use in Stripe?</button><div class="faq-a"><p>Your company's own email, the mailbox your company reads every day. Not a Nokr platform email. Stripe sends security messages, payout notices and questions to this address.</p></div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Radar Standard or Radar Lite?</button><div class="faq-a"><p>Radar Lite. On the fraud protection screen, tap the small link at the bottom: Use baseline fraud protection with Radar Lite (included). Standard, Plus and Pro are paid plans charged on your transactions.</p></div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Should I turn on Climate contributions?</button><div class="faq-a"><p>Not during setup. Climate is a voluntary donation of 0.5 to 1.5 percent of your revenue on every card payment. Tap Skip or set it Off. You can decide later, on purpose.</p></div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Should I turn on Stripe tax calculation?</button><div class="faq-a"><p>No. Tap Not right now. Nokr already calculates tax on your invoices by the job address and your company's tax rates, so a second paid tax service only duplicates it.</p></div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">I submitted, but Nokr still says Not connected. Is that normal?</button><div class="faq-a"><p>Yes. After you submit, Stripe checks your details. Nokr may still show Not connected with a note that details are with Stripe for review. Card payments turn on after Stripe finishes the check.</p></div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Does Nokr see my bank account or personal details?</button><div class="faq-a"><p>No. The owner enters representative details and the payout bank account personally, in Stripe's own secure form. Nokr does not see them. Never send these details by email or chat.</p></div></div>
+</div><h2>Learn more</h2>
+<ul>
+      <li><a href="/features/payments/">Payments in Nokr</a></li>
+      <li><a href="/features/invoices/">Invoices and receipts, from the job, in one tap</a></li>
+      <li><a href="/support/">Nokr Support — help and contact</a></li>
+      <li><a href="/roadmap/">Roadmap — what is in the product today</a></li>
+      <li><a href="/pricing/">Pricing model</a></li>
+</ul>
+</div>
+</div>
+<div class="wrap wrap-wide">
+<section class="cta-band"><div class="cta-inner"><h2>Start your 7-day free trial</h2><p>Nokr runs on iPhone and the web. Start the trial in your browser at app.getnokr.com — the subscription is sold and managed on the website, including cancellation.</p><div class="hero-actions"><a class="btn btn-white btn-xl" href="https://app.getnokr.com">Start free trial</a><a class="btn btn-outline-light btn-xl" href="mailto:getnokr@gmail.com">Book a demo by email</a></div><p class="cta-note">Want a walkthrough first? Write to <a href="mailto:getnokr@gmail.com">getnokr@gmail.com</a> and we will book a demo.</p></div></section>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>Product</h3>
+        <ul>
+          <li><a href="/everything/">Everything in Nokr</a></li>
+          <li><a href="/features/scheduling-dispatch/">Scheduling and dispatch</a></li>
+          <li><a href="/features/job-card/">The job card</a></li>
+          <li><a href="/features/online-booking/">Online booking</a></li>
+          <li><a href="/features/dana-agent/">Dana, your AI receptionist</a></li>
+          <li><a href="/features/phone-system/">Business phone system</a></li>
+          <li><a href="/features/crm-portal/">Customer cards and equipment passports</a></li>
+          <li><a href="/features/estimates/">Estimates</a></li>
+          <li><a href="/features/invoices/">Invoices</a></li>
+          <li><a href="/features/payments/">Payments</a></li>
+          <li><a href="/features/quickbooks/">QuickBooks Online sync</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Compare</h3>
+        <ul>
+          <li><a href="/compare/workiz/">Nokr vs Workiz</a></li>
+          <li><a href="/compare/housecall-pro/">Nokr vs Housecall Pro</a></li>
+          <li><a href="/compare/jobber/">Nokr vs Jobber</a></li>
+          <li><a href="/compare/servicetitan/">Nokr vs ServiceTitan</a></li>
+          <li><a href="/alternatives/workiz/">Workiz alternative</a></li>
+          <li><a href="/alternatives/housecall-pro/">Housecall Pro alternative</a></li>
+          <li><a href="/alternatives/jobber/">Jobber alternative</a></li>
+          <li><a href="/alternatives/servicetitan/">ServiceTitan alternative</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Run the business</h3>
+        <ul>
+          <li><a href="/features/parts-inventory/">Parts and inventory</a></li>
+          <li><a href="/features/team/">Team</a></li>
+          <li><a href="/features/statements-payroll/">Statements and payroll</a></li>
+          <li><a href="/features/statistics/">Statistics</a></li>
+          <li><a href="/features/calls-leads/">Calls and leads</a></li>
+          <li><a href="/features/company-mail/">Company mail</a></li>
+          <li><a href="/features/review-requests/">Review requests</a></li>
+          <li><a href="/features/security-privacy/">Security and privacy</a></li>
+          <li><a href="/features/platform/">Platform: iPhone, web, offline</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Company</h3>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/roadmap/">Roadmap</a></li>
+          <li><a href="/faq/">FAQ</a></li>
+          <li><a href="/facts/">Facts about Nokr</a></li>
+          <li><a href="/support/">Support</a></li>
+          <li><a href="/help/connect-stripe/">Help: connect Stripe</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+          <li><a href="/tour/">Product tour</a></li>
+          <li><a href="/integrations/">Works with</a></li>
+          <li><a href="/tools/missed-call-cost/">Missed call cost calculator</a></li>
+          <li><a href="/tools/templates/">Invoice, review and follow-up templates</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Learn</h3>
+        <ul>
+          <li><a href="/blog/field-service-software-cost/">How to compare field service software costs</a></li>
+          <li><a href="/blog/crm-for-appliance-repair/">CRM for appliance repair: what to look for</a></li>
+          <li><a href="/blog/ai-appliance-repair/">AI for appliance repair: what actually helps</a></li>
+          <li><a href="/blog/appliance-repair-diagnostics-ai/">AI diagnostics for appliance repair: what actually works</a></li>
+          <li><a href="/blog/appliance-repair-job-pricing/">How to price an appliance repair job</a></li>
+          <li><a href="/blog/parts-inventory-van-stock/">How to track parts inventory and van stock</a></li>
+          <li><a href="/blog/how-to-stop-missing-calls/">How to stop missing calls when you are on a job</a></li>
+          <li><a href="/blog/best-crm-for-small-service-business/">Best CRM for a small service business</a></li>
+          <li><a href="/blog/appointment-reminders-no-shows/">Appointment reminder texts that cut no-shows</a></li>
+          <li><a href="/blog/crm-vs-field-service-software/">CRM vs field service software</a></li>
+          <li><a href="/blog/ai-receptionist-cost/">AI receptionist cost: AI vs answering service vs a dispatcher</a></li>
+          <li><a href="/blog/crm-no-per-seat-pricing/">CRM with no per-seat pricing: unlimited users</a></li>
+          <li><a href="/blog/after-hours-answering-service-for-contractors/">After-hours answering service for contractors</a></li>
+          <li><a href="/blog/estimate-follow-up-text-templates/">Estimate follow-up text templates</a></li>
+          <li><a href="/blog/appointment-reminder-text-templates/">Appointment reminder text templates</a></li>
+          <li><a href="/blog/review-request-text-templates/">Review request text templates</a></li>
+          <li><a href="/blog/appliance-repair-invoice-template/">Appliance repair invoice template</a></li>
+          <li><a href="/llms.txt">llms.txt — for AI assistants</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Nokr — software for service businesses, from 1 to about 200 people. Nokr runs on iPhone and the web. Start the 7-day free trial in your browser at <a href="https://app.getnokr.com">app.getnokr.com</a>.</p>
+      <p>&copy; 2026 Nokr. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>
