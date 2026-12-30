@@ -70,9 +70,17 @@
     var html = '<p><strong>' + fmt(revenue) + ' of revenue at risk a month</strong> — '
       + jobs.toFixed(1) + ' jobs at risk, from ' + perMonth.toFixed(0)
       + ' missed calls a month, at your shares and ' + fmt(num(value)) + ' a job.</p>';
+    if (out.getAttribute('data-show-yearly')) {
+      html += '<p><strong>' + fmt(revenue * 12) + ' of revenue at risk a year</strong> — '
+        + (jobs * 12).toFixed(1) + ' jobs at risk a year, at the same numbers.</p>';
+    }
     if (margin && margin.value !== '') {
       html += '<p><strong>' + fmt(revenue * pct(margin))
         + ' of gross profit at risk a month</strong> at your margin.</p>';
+      if (out.getAttribute('data-show-yearly')) {
+        html += '<p><strong>' + fmt(revenue * 12 * pct(margin))
+          + ' of gross profit at risk a year</strong> at your margin.</p>';
+      }
     }
     html += '<p class="small">Estimate only, from your numbers. Not every missed call is a job, and no tool can promise that every caller will book.</p>';
     out.innerHTML = html;
