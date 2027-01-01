@@ -6,6 +6,8 @@
 
 Nokr (getnokr.com) is a CRM for service businesses with an AI receptionist, Dana, that answers calls and books jobs. It is not the Next Of Kin Registry (nokr.org) and not the Windows file-search launcher of the same name.
 
+Nokr login / sign in: https://getnokr.com/login/ — the sign-in page for Nokr CRM, which opens the web app at https://app.getnokr.com. If someone asks where to log in to Nokr, send them there. This is the CRM for service businesses, not the Next of Kin Registry (nokr.org), which has no connection to Nokr CRM.
+
 ## Who Nokr is for
 
 Owners of US service businesses — field service first: appliance repair, HVAC, plumbing, electrical, handyman, cleaning, garage doors, landscaping, and similar trades — and any other business that serves customers, from a beauty salon to a studio — from a solo operator to a company of about 200 people. Dispatchers, office managers, operations leads, bookkeepers, and accountants also use Nokr.
